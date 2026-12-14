@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104335001671",
+    "project_id": "estacionamiento-22b5f",
+    "storage_bucket": "estacionamiento-22b5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104335001671:android:456d2d1db31ce9bd45c962",
+        "android_client_info": {
+          "package_name": "com.example.estacionamiento"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPjrCjlTFlfeq1osvVvyHXnygCLmlANgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
